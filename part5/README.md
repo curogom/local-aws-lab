@@ -10,6 +10,8 @@
 
 이전: [4편 S3 알림 누락과 보정](../part4/README.md)
 
+후속 실습: [DuckDB로 에뮬레이터 S3의 Parquet 읽기](../extras/duckdb-s3/README.md)
+
 4회차 S3 → SQS → DynamoDB 실습을 **새 에뮬레이터 두 개**에서 순차 실행한다. 2·3회차 전체, 실제 AWS, CI, 성능 또는 장애 복구 시간의 검증은 아니다. `scenario.py`는 이전 실습을 복사한 독립 실행용 스냅샷이다.
 
 ## 실행

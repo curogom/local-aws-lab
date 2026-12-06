@@ -7,3 +7,4 @@ results/
 *.zip
 .DS_Store
 docs/blog-draft.md
+.venv-duckdb/

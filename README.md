@@ -2,6 +2,9 @@
 
 AWS 계정에 연결하지 않고 AWS Emulator로 SQS·S3·DynamoDB를 실습한 5편 시리즈입니다. Kafka와 PostgreSQL은 해당 회차에서 별도로 실행한 구성요소입니다. 로컬 관측 결과는 실제 AWS의 권한, 서비스 한도, 처리량 또는 운영 환경의 동작을 보장하지 않습니다.
 
+> **후속 실습** · [DuckDB + S3 에뮬레이터 바로 실행](extras/duckdb-s3/README.md)
+> 로컬과 에뮬레이터에서 같은 Parquet를 읽고, 중복된 이벤트가 집계에 미치는 영향을 확인해요.
+
 ## 시리즈 읽기 가이드
 
 [한국어 시리즈 전체 보기 · KeyFlow](https://www.keyflow.me/@curogom/series/2026-11-15-aws-emulator)
@@ -17,6 +20,10 @@ AWS 계정에 연결하지 않고 AWS Emulator로 SQS·S3·DynamoDB를 실습한
 | [5. 초기화 후 재현](part5/README.md) | [한국어 · KeyFlow](https://www.keyflow.me/ko/@curogom/post/2026-11-26-%EB%A1%9C%EC%BB%AC%EC%97%90%EC%84%9C-%EC%8B%A4%ED%96%89%ED%95%98%EB%8A%94-aws-%EC%8B%A4%ED%97%98%EC%8B%A4-5-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0%EB%A5%BC-%EB%B9%84%EC%9A%B0%EA%B3%A0-%EB%8B%A4%EC%8B%9C-%EB%8F%8C%EB%A0%A4%EB%8F%84-%EA%B0%99%EC%9D%80-%EA%B2%B0%EA%B3%BC%EA%B0%80-%EB%82%98%EC%98%AC%EA%B9%8C%EC%9A%94) · [English · Medium](https://curogom.dev/running-aws-locally-part-5-do-you-get-the-same-result-after-a-clean-start-aae142411f13) | 빈 시작 상태, 시나리오별 판정, 두 호스트 간 결과 일치 | 독립 실행 패키지 |
 
 루트 빠른 시작은 1·2편을 위한 것입니다. 5편은 별도 에뮬레이터 버전과 실행 절차를 사용하므로 [5편 README](part5/README.md)를 따라가세요.
+
+### 시리즈 다음에 보면 좋은 실습
+
+[DuckDB + S3 에뮬레이터](extras/duckdb-s3/README.md)는 5편과 같은 에뮬레이터를 저장소로 두고 데이터를 읽는 후속 실습입니다. DuckDB는 로컬에서 실행하며, Docker 없이 집계만 먼저 확인할 수도 있어요.
 
 ## 빠른 시작
 
