@@ -12,11 +12,12 @@ DuckDB로 **같은 합성 이벤트를 로컬 파일과 S3 API 너머에서 읽�
 
 ## 1. 로컬에서 먼저 실행
 
-Python 3.10 이상이 필요합니다. 아래 명령은 저장소 루트에서 실행합니다. 의존성을 처음 설치할 때만 인터넷이 필요하며, 이 단계에는 Docker나 AWS 계정이 필요 없어요.
+DuckDB 2.0.1은 [Python 3.11 이상](https://pypi.org/project/duckdb/2.0.1/)이 필요해요. Apple Silicon Mac에서 미리 빌드된 패키지로 설치하려면 Python 3.12 이상을 권장합니다. 아래 명령은 저장소 루트에서 실행합니다. 의존성을 처음 설치할 때만 인터넷이 필요하며, 이 단계에는 Docker나 AWS 계정이 필요 없어요.
 
 ```bash
 git clone https://github.com/curogom/local-aws-lab.git
 cd local-aws-lab
+python3 --version
 python3 -m venv .venv-duckdb
 source .venv-duckdb/bin/activate
 python -m pip install -r extras/duckdb-s3/requirements.txt
